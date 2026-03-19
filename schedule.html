@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Schedule &amp; Rules | New Creation Dance Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#0e0e10",
+                        "tertiary": "#cecece",
+                        "background": "#131315",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-fixed-variant": "#005049",
+                        "on-primary-fixed-variant": "#574500",
+                        "tertiary-container": "#b2b3b3",
+                        "secondary-container": "#00c6b6",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-secondary": "#003732",
+                        "on-primary": "#3c2f00",
+                        "primary": "#f2ca50",
+                        "on-primary-container": "#554300",
+                        "surface-bright": "#39393b",
+                        "on-background": "#e4e2e4",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e4e2e4",
+                        "surface-container-highest": "#353437",
+                        "surface-container-high": "#2a2a2c",
+                        "outline-variant": "#4d4635",
+                        "surface-tint": "#e9c349",
+                        "on-primary-fixed": "#241a00",
+                        "surface": "#131315",
+                        "surface-dim": "#131315",
+                        "on-tertiary-container": "#434546",
+                        "primary-container": "#d4af37",
+                        "inverse-on-surface": "#303032",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-surface-variant": "#d0c5af",
+                        "surface-container": "#1f1f21",
+                        "on-surface": "#e4e2e4",
+                        "surface-container-low": "#1b1b1d",
+                        "on-tertiary": "#2f3131",
+                        "on-secondary-container": "#004c46",
+                        "secondary-fixed": "#61f9e9",
+                        "outline": "#99907c",
+                        "on-secondary-fixed": "#00201d",
+                        "primary-fixed-dim": "#e9c349",
+                        "tertiary-fixed": "#e2e2e2",
+                        "inverse-primary": "#735c00",
+                        "secondary-fixed-dim": "#3adccc",
+                        "secondary": "#43e2d2",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#353437",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#1a1c1c"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Newsreader"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .kinetic-border {
+            border-image: linear-gradient(to bottom, #f2ca50, transparent) 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131315]/60 backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<img alt="Logo" class="w-8 h-8" data-alt="Minimalist gold musical note logo" src="WhatsApp_Image_2026-03-18_at_10.39.31_PM-removebg-preview.png">
+<span class="text-2xl font-black tracking-tighter text-[#f2ca50] font-headline uppercase">New Creation Dance and fitness</span>
+</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1 font-headline tracking-tight font-bold uppercase text-sm" href="#">Schedule</a>
+<a class="text-slate-400 hover:text-white transition-colors hover:scale-105 hover:text-[#f2ca50] duration-300 font-headline tracking-tight font-bold uppercase text-sm" href="#">Rules</a>
+<a class="text-slate-400 hover:text-white transition-colors hover:scale-105 hover:text-[#f2ca50] duration-300 font-headline tracking-tight font-bold uppercase text-sm" href="#">Classes</a>
+<a class="text-slate-400 hover:text-white transition-colors hover:scale-105 hover:text-[#f2ca50] duration-300 font-headline tracking-tight font-bold uppercase text-sm" href="#">About</a>
+<a class="text-slate-400 hover:text-white transition-colors hover:scale-105 hover:text-[#f2ca50] duration-300 font-headline tracking-tight font-bold uppercase text-sm" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-md font-headline font-bold text-sm hover:scale-105 transition-transform active:scale-95 shadow-lg shadow-primary/10">
+                Join Academy
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-40 pb-24 px-8 overflow-hidden">
+<div class="max-w-screen-xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="relative z-10">
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs font-semibold mb-4 block">Refine Your Motion</span>
+<h1 class="font-headline text-6xl md:text-8xl font-black tracking-tighter text-on-background leading-[0.9] mb-8">
+                    FIND YOUR <br/> <span class="text-primary italic font-body font-normal">Rhythm.</span>
+</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-md leading-relaxed italic">
+                    "Technique is the foundation, but passion is the heartbeat. Discover the schedule that aligns with your artistic journey."
+                </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/10 blur-3xl rounded-full opacity-50"></div>
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant/20 shadow-2xl">
+<img alt="Contemporary dancer in motion" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Dancer in black attire performing contemporary move" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEEVbeNlDn8Pcq835gKHfxGyuFqjxuV8I5oOqQR5OZLC4zvIq29qoFFv8aivio2n49TC-KB3EhKIZt_JSTSx_aJwDuFwO982d1NFOo5Bpj6zLf1rKJO3a36q92rsGp3FOrKTr4_zpzoyAYpSgpD9IXRYc2N69Bx6YCjwQGJ8Zsh8p44iQMf9S47dHPa6LXrsv1rBRJ386s1hXTMha8GNli_Au4s2LAm1stjGoApht0xESYF0N2b-o8L7G-95CmNUzvGdwElfn5g3GV"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Class Schedule Section -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline text-4xl font-bold tracking-tight text-on-background uppercase">Class Schedule</h2>
+<div class="h-1 w-24 bg-secondary mt-2"></div>
+</div>
+<p class="font-body text-lg italic text-slate-400 max-w-sm">
+                    Structured sessions designed for growth, from dawn till dusk.
+                </p>
+</div>
+<div class="grid lg:grid-cols-2 gap-8">
+<!-- Weekday Batch -->
+<div class="bg-surface-container-highest p-8 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 font-headline text-8xl font-black select-none group-hover:text-primary transition-colors">MON-FRI</div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">calendar_view_week</span>
+                        WEEKDAY BATCHES
+                    </h3>
+<div class="space-y-6">
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background">Classical Ballet</h4>
+<span class="font-label text-xs text-secondary font-medium uppercase">Morning Session</span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-primary">09:00 - 10:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">AM</p>
+</div>
+</div>
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background">Contemporary</h4>
+<span class="font-label text-xs text-secondary font-medium uppercase">Evening Session</span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-primary">04:00 - 05:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">PM</p>
+</div>
+</div>
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background">Hip-Hop Advanced</h4>
+<span class="font-label text-xs text-secondary font-medium uppercase">CreativeSession</span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-primary">05:00 - 06:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">PM</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Weekend Batch -->
+<div class="bg-surface-container-highest p-8 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 font-headline text-8xl font-black select-none group-hover:text-secondary transition-colors">SAT-SUN</div>
+<h3 class="font-headline text-2xl font-bold text-secondary mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">event_available</span>
+                        WEEKEND BATCHES
+                    </h3>
+<div class="space-y-6">
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background"></h4>
+<span class="font-label text-xs text-primary font-medium uppercase">Morning Batch</span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-secondary">09:00 - 10:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">AM</p>
+</div>
+</div>
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background">Open Choreography</h4>
+<span class="font-label text-xs text-primary font-medium uppercase"></span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-secondary">04:00 - 05:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">PM</p>
+</div>
+</div>
+<div class="flex justify-between items-center p-4 rounded-lg bg-surface-dim hover:bg-surface-container-high transition-colors">
+<div>
+<h4 class="font-headline font-bold text-on-background">Street Styles</h4>
+<span class="font-label text-xs text-primary font-medium uppercase">Evening Intensives</span>
+</div>
+<div class="text-right">
+<span class="font-headline font-black text-xl text-secondary">05:00 - 06:00</span>
+<p class="text-[10px] font-label text-slate-500 uppercase">PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Studio Rules Section -->
+<section class="py-24 px-8">
+<div class="max-w-screen-xl mx-auto grid lg:grid-cols-5 gap-12 items-start">
+<div class="lg:col-span-2">
+<h2 class="font-headline text-5xl font-black tracking-tighter text-on-background uppercase leading-none mb-6">STUDIO <br/><span class="text-primary italic font-body font-normal lowercase">Etiquette</span></h2>
+<p class="font-body text-xl text-slate-400 italic mb-8">Respecting the space allows the art to flourish. Please adhere to our academy standards.</p>
+<div class="p-8 border-l-2 border-primary bg-surface-container-low italic text-on-surface-variant font-body">
+                    "Discipline is the bridge between goals and accomplishment."
+                </div>
+</div>
+<div class="lg:col-span-3 grid md:grid-cols-2 gap-4">
+<!-- Rule 1 -->
+<div class="bg-surface-container-high p-6 rounded-lg flex flex-col gap-4 border-b border-transparent hover:border-primary transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-3xl">schedule</span>
+<h4 class="font-headline font-bold uppercase text-sm tracking-widest">Early Arrival</h4>
+<p class="font-body text-slate-400 text-sm">Please arrive at least 10 minutes early to warm up and prepare your mind for the session.</p>
+</div>
+<!-- Rule 2 -->
+<div class="bg-surface-container-high p-6 rounded-lg flex flex-col gap-4 border-b border-transparent hover:border-secondary transition-all duration-300">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">checkroom</span>
+<h4 class="font-headline font-bold uppercase text-sm tracking-widest">Proper Attire</h4>
+<p class="font-body text-slate-400 text-sm">Wear appropriate dance attire that allows for full range of motion. Form-fitting clothes preferred.</p>
+</div>
+<!-- Rule 3 -->
+<div class="bg-surface-container-high p-6 rounded-lg flex flex-col gap-4 border-b border-transparent hover:border-primary transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-3xl">diversity_3</span>
+<h4 class="font-headline font-bold uppercase text-sm tracking-widest">Mutual Respect</h4>
+<p class="font-body text-slate-400 text-sm">Respect the instructors and your peers. Maintain a positive, supportive environment for everyone.</p>
+</div>
+<!-- Rule 4 -->
+<div class="bg-surface-container-high p-6 rounded-lg flex flex-col gap-4 border-b border-transparent hover:border-secondary transition-all duration-300">
+<span class="material-symbols-outlined text-secondary text-3xl">no_food</span>
+<h4 class="font-headline font-bold uppercase text-sm tracking-widest">No Food Policy</h4>
+<p class="font-body text-slate-400 text-sm">No food or open drinks are allowed inside the studio. Water bottles must be securely capped.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location Section -->
+<section class="py-24 px-8 bg-surface-container-lowest">
+<div class="max-w-screen-xl mx-auto">
+<div class="grid lg:grid-cols-12 gap-12 items-stretch">
+<div class="lg:col-span-4 flex flex-col justify-between">
+<div>
+<h2 class="font-headline text-4xl font-black text-on-background uppercase mb-8">Reach Out</h2>
+<div class="space-y-8">
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<h5 class="font-headline font-bold text-sm uppercase text-slate-300">Studio Address</h5>
+<p class="font-body text-lg italic text-on-surface">Add: Ground Floor Maddi Complex, Near Shubham Petrol Pump, Hyd Road, YADGIRI - 585 202.<br/></p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary mt-1">mail</span>
+<div>
+<h5 class="font-headline font-bold text-sm uppercase text-slate-300">Email Us</h5>
+<p class="font-body text-lg italic text-on-surface">contact@newcreationdance.com</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary mt-1">call</span>
+<div>
+<h5 class="font-headline font-bold text-sm uppercase text-slate-300">Phone Support</h5>
+<p class="font-body text-lg italic text-on-surface">+91 98765-43210</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 relative rounded-xl overflow-hidden min-h-[400px]">
+<!-- Placeholder for Map -->
+<div class="absolute inset-0 bg-[#1b1b1d] flex items-center justify-center">
+<img alt="Map view"  data-alt="Monochrome artistic map view of city streets" data-location="Dance District" src="classes.png">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent"></div>
+<div class="relative z-10 flex flex-col items-center">
+
+<p class="mt-4 font-headline font-bold text-primary tracking-widest uppercase text-xs">
+    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#1b1b1d] w-full py-12 px-8 border-t border-[#4d4635]/15">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-[#f2ca50] font-['Epilogue'] font-bold uppercase text-xl">New Creation Dance and Fitness</span>
+</div>
+<p class="font-['Newsreader'] italic text-lg text-slate-500">
+                © 2024 New Creation Dance and Fitness. Excellence in Motion.
+            </p>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-[#43e2d2] transition-colors font-label text-sm" href="registration.html">Register</a>
+<a class="text-slate-500 hover:text-[#43e2d2] transition-colors font-label text-sm" href="https://www.google.com/maps/search/?api=1&query=Ground+Floor+Maddi+Complex+Shubham+Petrol+Pump+Yadgiri+585202">address</a>
+<a class="text-slate-500 hover:text-[#43e2d2] transition-colors font-label text-sm" href="instructor.html">instructor</a>
+<a class="text-slate-500 hover:text-[#43e2d2] transition-colors font-label text-sm" href="index.html">Home</a>
+</div>
+</div>
+</footer>
+</body></html>

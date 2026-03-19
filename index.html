@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="registration.html" >
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#3adccc",
+              "on-primary-container": "#554300",
+              "background": "#131315",
+              "inverse-primary": "#735c00",
+              "on-background": "#e4e2e4",
+              "on-primary-fixed-variant": "#574500",
+              "on-primary-fixed": "#241a00",
+              "tertiary": "#cecece",
+              "outline": "#99907c",
+              "on-error": "#690005",
+              "secondary-fixed": "#61f9e9",
+              "primary": "#f2ca50",
+              "on-tertiary": "#2f3131",
+              "secondary-container": "#00c6b6",
+              "tertiary-fixed": "#e2e2e2",
+              "primary-fixed-dim": "#e9c349",
+              "surface-container-high": "#2a2a2c",
+              "outline-variant": "#4d4635",
+              "on-error-container": "#ffdad6",
+              "error-container": "#93000a",
+              "error": "#ffb4ab",
+              "primary-fixed": "#ffe088",
+              "surface-bright": "#39393b",
+              "on-surface-variant": "#d0c5af",
+              "on-primary": "#3c2f00",
+              "tertiary-container": "#b2b3b3",
+              "surface-container-low": "#1b1b1d",
+              "surface": "#131315",
+              "surface-container-lowest": "#0e0e10",
+              "on-surface": "#e4e2e4",
+              "surface-variant": "#353437",
+              "primary-container": "#d4af37",
+              "on-tertiary-fixed": "#1a1c1c",
+              "on-tertiary-container": "#434546",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "on-secondary-fixed-variant": "#005049",
+              "surface-tint": "#e9c349",
+              "secondary": "#43e2d2",
+              "inverse-surface": "#e4e2e4",
+              "surface-dim": "#131315",
+              "on-secondary": "#003732",
+              "surface-container": "#1f1f21",
+              "on-tertiary-fixed-variant": "#454747",
+              "on-secondary-container": "#004c46",
+              "on-secondary-fixed": "#00201d",
+              "inverse-on-surface": "#303032",
+              "surface-container-highest": "#353437"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(19, 19, 21, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .kinetic-text {
+        text-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      }
+      .glow-shadow {
+        box-shadow: 0 0 30px 5px rgba(242, 202, 80, 0.06);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131315]/60 backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]">
+<div class="flex justify-between items-center px-6 md:px-8 lg:px-12 py-3 md:py-4">
+<div class="text-sm md:text-2xl font-black text-[#f2ca50] tracking-tighter font-headline uppercase"><img alt="New Creation Dance and Fitness Logo" class="h-10 md:h-12 w-auto" src="https://lh3.googleusercontent.com/aida/ADBb0ujkaAZ5WS8pt_iMWepJ3oyaxtMLxQ7Wjm7jEAfcXPI7ZlvcKLObFdvUy9UI5XeT9yhtB7jghYcWKpwwcgKk9h60r6cSOPnLUWjuia9AVX3kW1S-4FqKDF4c2zcTblJ4nYVJgQTm1oKPBWQQbq5DxdW8ORVzhjj6v8TC0RnY7HtT8O2t9RyXx2xULagNx7OeEU2unSHtt0iFz3aijE9osGm-TRNZ5OnB1lvFUbIZL7LYfwX0-j8avXuDhsq5DbqUA-odZeMGdUkxR7s"/></div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline tracking-tight font-bold uppercase text-xs text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1 hover:scale-105 transition-transform duration-300" href="index.html">Home</a>
+<a class="font-headline tracking-tight font-bold uppercase text-xs text-white/70 hover:text-white transition-colors hover:scale-105 transition-transform duration-300" href="performance.html">Performance</a>
+<a class="font-headline tracking-tight font-bold uppercase text-xs text-white/70 hover:text-white transition-colors hover:scale-105 transition-transform duration-300" href="instructor.html">Instructors</a>
+<a class="font-headline tracking-tight font-bold uppercase text-xs text-white/70 hover:text-white transition-colors hover:scale-105 transition-transform duration-300" href="registration.html">Register</a>
+</div>
+<div class="hidden md:block">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-md font-headline font-bold text-xs uppercase tracking-wider hover:scale-105 transition-transform duration-300">
+              <a href="registration.html" class="inline-block bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold uppercase px-8 py-4 rounded-xl hover:scale-105 transition-all shadow-lg">
+            Join a Class  </a>
+                      </button>
+</div>
+<button id="mobile-menu-btn" class="md:hidden text-primary hover:text-secondary focus:outline-none transition-colors">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden absolute top-full left-0 right-0 md:hidden bg-surface-container-highest border-t border-primary/40 z-40 shadow-2xl">
+<div class="flex flex-col gap-0 px-4 py-3">
+<a class="font-headline font-bold uppercase text-sm text-primary py-3 border-b border-primary/20 hover:bg-primary/10 px-2 transition-colors" href="index.html">Home</a>
+<a class="font-headline font-bold uppercase text-sm text-white/70 hover:text-white py-3 border-b border-primary/20 hover:bg-primary/10 px-2 transition-colors" href="performance.html">Performance</a>
+<a class="font-headline font-bold uppercase text-sm text-white/70 hover:text-white py-3 border-b border-primary/20 hover:bg-primary/10 px-2 transition-colors" href="instructor.html">Instructors</a>
+<a class="font-headline font-bold uppercase text-sm text-white/70 hover:text-white py-3 hover:bg-primary/10 px-2 transition-colors" href="registration.html">Register</a>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-4 py-3 rounded-md font-headline font-bold text-xs uppercase w-full mt-3 hover:scale-105 transition-transform">
+                Join a Class
+            </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center overflow-hidden pt-28 md:pt-20">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="Cinematic shot of a dancer in motion with stage lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWzoGUwsusP-8XwS8tT9wAgxdyjZrGwhdi2Av3KW0iBHRfExzbNf1zxI0j1zC9Z8ruAq8QHKw0MC2hCgoGdK2jkxAurM2YXoDh0pv-cPEe8JKN3-_lAhE-zpLr4Nf0IVUs0-ho1Sfc2waKC20XZdS9DZExDOSwMOBs23htxsnVw2oiNebA6c7S0LS9RehAa5ulV5Fg3utEpWZv-haTc9-N2-ntQ3dlaJhBaNsqGGv1KDho_4Rpw19OB7PR9AMSqbMcBH7TcNyZo0Gq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/20"></div>
+</div>
+<div class="container mx-auto px-6 md:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-8">
+<div class="mb-4 md:mb-6 inline-block py-1 px-3 bg-secondary/10 border border-secondary/20 rounded-full">
+<span class="font-label text-xs font-bold tracking-widest text-secondary uppercase">Est. 2021</span>
+</div>
+<h1 class="font-headline text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-tight md:leading-none kinetic-text mb-4 md:mb-8">
+                    Where Every <span class="text-primary italic">Movement</span> is a <span class="block md:inline">New Creation</span>
+                </h1>
+<p class="font-body text-base sm:text-lg md:text-xl lg:text-2xl text-on-surface-variant max-w-2xl mb-6 md:mb-12 italic leading-relaxed">
+                    Unleash your artistic voice through the discipline of movement. From classical foundations to modern expression, we shape the future of dance.
+                </p>
+<div class="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-6">
+<button class="border border-secondary text-secondary px-6 md:px-10 py-3 md:py-4 rounded-md font-headline font-bold text-sm md:text-lg uppercase tracking-wider hover:scale-105 hover:bg-secondary/5 transition-all duration-300 w-full sm:w-auto">
+  <a href="schedule.html">
+                    View Schedule
+                        </a>
+                        <a href="schedule.html">
+                        </a>
+                    </button>
+                   
+</div>
+</div>
+<div class="hidden lg:block lg:col-span-4 relative">
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-primary/10 blur-[100px] rounded-full"></div>
+<img class="w-full relative z-10 mix-blend-screen opacity-90 drop-shadow-[0_0_30px_rgba(242,202,80,0.3)]" data-alt="Academy logo emblem with gold metallic texture" src="https://lh3.googleusercontent.com/aida/ADBb0ujkaAZ5WS8pt_iMWepJ3oyaxtMLxQ7Wjm7jEAfcXPI7ZlvcKLObFdvUy9UI5XeT9yhtB7jghYcWKpwwcgKk9h60r6cSOPnLUWjuia9AVX3kW1S-4FqKDF4c2zcTblJ4nYVJgQTm1oKPBWQQbq5DxdW8ORVzhjj6v8TC0RnY7HtT8O2t9RyXx2xULagNx7OeEU2unSHtt0iFz3aijE9osGm-TRNZ5OnB1lvFUbIZL7LYfwX0-j8avXuDhsq5DbqUA-odZeMGdUkxR7s"/>
+</div>
+</div>
+</section>
+<!-- Dance Styles Grid (Bento Style) -->
+<section class="py-12 md:py-24 bg-surface-container-low relative">
+<div class="container mx-auto px-6 md:px-8 lg:px-12">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-4">
+<div class="max-w-xl w-full md:w-auto">
+<h2 class="font-headline text-2xl md:text-4xl font-bold uppercase tracking-tight text-on-surface mb-2 md:mb-4">Dance Styles Taught</h2>
+<p class="text-on-surface-variant italic text-base md:text-lg">Diverse disciplines curated for every level of artistic expression.</p>
+</div>
+<div class="h-px flex-grow bg-outline-variant/20 mx-8 hidden md:block mb-4"></div>
+<span class="font-label text-sm uppercase tracking-widest text-primary font-bold mb-4">Explore Our Curriculums</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+<!-- Hip-Hop -->
+<div class="md:col-span-2 group relative overflow-hidden bg-surface-container-high rounded-lg p-8 h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="Hip-hop dancer performing powerful urban moves" src="da1.jpeg"https://lh3.googleusercontent.com/aida-public/AB6AXuDvrddPbJxgWZqdAB09ausHYoEbog4LPrfzVDdc0HSMG8Xs10-n6jG8yM2mth9xS0C8PsBI_42Nut864gAROfp7zzvLoEOHtEkTOlck5ip-VOUwcLoubK20NtIKlxQlIchnRy9C316dgmXXQEiCh9RkvErzvIbPlVDDpxGs4YFpo_KhkFiLNT8MSFPHNclDbLCrsUWei4siWO7mcLrLdpX661oD_TEz_VAEU2xVxxjcAesimCeTGOYKuiVrFrB3y9qcHYN_YjojjrIt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="music_note">music_note</span>
+<h3 class="font-headline text-3xl font-black uppercase text-white mb-2">Hip-Hop</h3>
+<p class="font-body text-on-surface-variant italic mb-6">Urban rhythm and high-energy choreography focused on footwork and freestyle flow.</p>
+<a class="text-primary font-label text-xs font-bold uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                            View Classes <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Contemporary -->
+<div class="group relative overflow-hidden bg-surface-container-high rounded-lg p-8 h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="Contemporary dancer in fluid pose" src="da2.jpeg"https://lh3.googleusercontent.com/aida-public/AB6AXuA__D89pB492eQkacqZDijXB-Tek9HJj5FvGZi1fpKXrnfKT_nLKdWNjmZMOvrio7iPyL6xz1Bp9qA4ZOCldknOJuWU9VwCj9pUXW2YMXovxYk6hEb5laOmckqoBAMBiZ19OoNqz_zkneShLFflny3Q_2sEk8Y4zFR1j388kejxGlNT8FJpXgfS6g4SutRqoxIk2NQGPkB4SmAjP7xGaztoSrfGOhKaZH--9ZtGUKIx9-la7xYiBeiNUIJkGIcnUi4Qz-ZbL46RbBgJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="air">air</span>
+<h3 class="font-headline text-2xl font-black uppercase text-white mb-2">Contemporary</h3>
+<p class="font-body text-sm text-on-surface-variant italic mb-6">Emotive storytelling through fluid, organic movements.</p>
+</div>
+</div>
+<!-- Ballet -->
+<div class="group relative overflow-hidden bg-surface-container-high rounded-lg p-8 h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="Ballerina performing a classical en pointe pose" src="da3.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="straighten">straighten</span>
+<h3 class="font-headline text-2xl font-black uppercase text-white mb-2">Free Style</h3>
+<p class="font-body text-sm text-on-surface-variant italic mb-6">The technical foundation of all dance styles, focusing on creativity.</p>
+</div>
+</div>
+
+<div class="group relative overflow-hidden bg-surface-container-high rounded-lg p-8 h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="Ballerina performing a classical en pointe pose" src="da4.jpg"/>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="straighten">straighten</span>
+<h3 class="font-headline text-2xl font-black uppercase text-white mb-2">B-Boying</h3>
+<p class="font-body text-sm text-on-surface-variant italic mb-6">Where rhythm meets gravity and flexibility.</p>
+</div>
+</div>
+
+
+<div class="group relative overflow-hidden bg-surface-container-high rounded-lg p-8 h-[400px] flex flex-col justify-end">
+<div class="absolute inset-0 opacity-40 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="Ballerina performing a classical en pointe pose" src="da5.jpeg"/>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="straighten">straighten</span>
+<h3 class="font-headline text-2xl font-black uppercase text-white mb-2">Classical</h3>
+<p class="font-body text-sm text-on-surface-variant italic mb-6">Every gesture in classical dance tells a story of culture and heritage..</p>
+</div>
+</div>
+
+
+
+</section>
+<!-- About Instructor Section -->
+<section class="py-12 md:py-32 relative overflow-hidden">
+<div class="absolute -right-20 top-0 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
+<div class="container mx-auto px-6 md:px-8 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-16 items-center">
+<div class="lg:col-span-5 relative">
+<div class="absolute inset-0 border-2 border-primary/20 -m-6 z-0"></div>
+<div class="relative z-10 aspect-[4/5] bg-surface-container-highest overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of Head Instructor Vikas pawar" src="IMG_0693.PNG"/>
+</div>
+<div class="absolute -bottom-10 -right-10 bg-primary p-8 rounded-lg shadow-xl z-20">
+<span class="font-headline text-on-primary font-black text-4xl uppercase leading-none">10+</span>
+<p class="font-label text-on-primary text-xs uppercase font-bold tracking-widest mt-2">Years of Artistic Mastery</p>
+</div>
+</div>
+<div class="lg:col-span-7">
+<span class="font-label text-primary font-bold tracking-widest uppercase mb-2 md:mb-4 block text-xs md:text-sm"></span>
+<h2 class="font-headline text-3xl md:text-5xl font-black uppercase tracking-tighter text-on-surface mb-4 md:mb-8">Vikas Pawar</h2>
+<div class="space-y-3 md:space-y-6 font-body text-base md:text-xl text-on-surface-variant leading-relaxed">
+<p class="italic">"Dance is the hidden language of the soul. At New Creation, we don't just teach steps; we cultivate the artist within each student."</p>
+<p>Vikas Pawar is an internationally acclaimed choreographer and principal dancer with over 10 years of professional experience across india. His teaching philosophy balances rigid technical precision with the freedom of modern expression.</p>
+<p>Having trained at the prestigious Royal Academy of Dance, Vikas brings a wealth of knowledge in classical ballet, but his true passion lies in developing 'Kinetic Editorial'—a style that fuses high-fashion aesthetics with raw emotional movement.</p>
+</div>
+<div class="mt-12 flex gap-8">
+<div>
+<p class="font-headline font-bold text-on-surface uppercase mb-1">Awards</p>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest"></p>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div>
+<p class="font-headline font-bold text-on-surface uppercase mb-1">Recognition</p>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest">Excellence in  Performance</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Performance Timeline / CTA -->
+<section class="py-12 md:py-24 bg-surface text-center relative">
+<div class="max-w-4xl mx-auto px-6 md:px-8 lg:px-12">
+<h2 class="font-headline text-2xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter mb-4 md:mb-8 leading-tight">
+                Ready to find your <span class="text-secondary italic">rhythm</span>?
+            </h2>
+<p class="font-body text-base md:text-xl lg:text-2xl text-on-surface-variant italic mb-8 md:mb-12">
+                Join our next seasonal intake. Limited slots available for all levels.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center items-center">
+<button class="w-full sm:w-auto bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 md:px-12 py-3 md:py-5 rounded-md font-headline font-bold text-sm md:text-xl uppercase tracking-wider hover:scale-105 transition-transform duration-300 glow-shadow">
+  <a href="registration.html" class="inline-block bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold uppercase px-8 py-4 rounded-xl hover:scale-105 transition-all shadow-lg">
+                    enroll now 
+  </a>
+                </button>
+
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary" data-icon="event_available">event_available</span>
+<span class="font-label text-sm uppercase font-bold tracking-widest">Summer Camp Classes Start from 1 April</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#1b1b1d] w-full py-8 md:py-12 px-6 md:px-8 lg:px-12">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 max-w-7xl mx-auto">
+<div class="flex flex-col gap-4 md:gap-6 col-span-1 sm:col-span-2 md:col-span-1">
+<div class="text-[#f2ca50] font-['Epilogue'] font-bold text-base md:text-xl uppercase tracking-tighter">
+                    New Creation Dance and Fitness
+                </div>
+<p class="font-['Newsreader'] italic text-sm md:text-lg text-white/50">
+                    A space for disciplined artistry and soulful movement. Transforming lives through the power of dance.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-4 md:gap-8 col-span-1 sm:col-span-2 md:col-span-1">
+<div class="flex flex-col gap-2 md:gap-4">
+<h4 class="font-headline font-bold text-white uppercase text-xs md:text-sm tracking-widest">Navigation</h4>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="index.html">Home</a>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="performance.html">Classes</a>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="instructor.html">Instructors</a>
+</div>
+<div class="flex flex-col gap-2 md:gap-4">
+<h4 class="font-headline font-bold text-white uppercase text-xs md:text-sm tracking-widest">Support</h4>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="#">Terms of Service</a>
+<a class="font-['Newsreader'] italic text-sm md:text-lg text-white/50 hover:text-[#f2ca50] transition-colors" href="#">Contact Us +91 90192 06075/95351 69700</a>
+</div>
+</div>
+<div class="flex flex-col gap-4 md:gap-6 col-span-1 sm:col-span-2 md:col-span-1">
+<h4 class="font-headline font-bold text-white uppercase text-xs md:text-sm tracking-widest">Newsletter</h4>
+<div class="relative">
+<input class="w-full bg-surface-container-highest border-b border-outline/20 py-2 md:py-3 px-0 font-body italic text-white text-sm focus:ring-0 focus:border-primary transition-all bg-transparent" placeholder="Email Address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="text-white/30 font-['Newsreader'] italic text-xs md:text-sm">
+                    © 2024 New Creation Dance Academy. All rights reserved.
+                </div>
+
+</div>
+</div>
+</footer>
+
+<script>
+// Mobile Menu Toggle
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+
+if (mobileMenuBtn) {
+  mobileMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+  
+  // Close menu when a link is clicked
+  const menuLinks = mobileMenu.querySelectorAll('a');
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+  });
+}
+</script>
+</body></html>
